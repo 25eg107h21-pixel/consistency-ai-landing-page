@@ -3,12 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Consistency.AI — Build Consistency. Build Your Future.</title>
-  <meta name="description" content="Master Python, strengthen problem-solving skills, and prepare for technical interviews with Consistency.AI's structured 12-week Python and Week 13+ DSA learning journey.">
+  <title>Consistency.AI — The Code Universe</title>
+  <meta name="description" content="A futuristic, interactive Python & DSA learning universe. Master Python across Days 1–84, transition into Week 13+ DSA, and build daily consistency.">
   <link rel="stylesheet" href="./style.css">
 </head>
 <body id="top">
   <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Persistent Full-Viewport 3D Universe Canvas -->
+  <canvas id="universe-canvas" class="universe-canvas" aria-hidden="true"></canvas>
 
   <header class="site-header" id="site-header">
     <div class="container header-inner">
@@ -44,531 +47,488 @@
         </ul>
       </nav>
     </div>
+    <div class="scroll-progress-track" aria-hidden="true">
+      <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
+    </div>
   </header>
 
-  <main id="main-content">
-    <!-- Hero Section -->
-    <section class="hero section" id="home" aria-labelledby="hero-heading">
-      <div class="container hero-grid">
-        <div class="hero-content">
-          <div class="hero-eyebrow">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>Structured Daily Coding Program</span>
-          </div>
+  <!-- Chapter HUD -->
+  <aside class="scene-hud" id="scene-hud" aria-label="Universe chapters">
+    <a href="#home" class="hud-step is-active" data-scene="0"><span class="hud-dot"></span><span>01 · Genesis</span></a>
+    <a href="#curriculum" class="hud-step" data-scene="1"><span class="hud-dot"></span><span>02 · Python</span></a>
+    <a href="#dsa" class="hud-step" data-scene="2"><span class="hud-dot"></span><span>03 · DSA</span></a>
+    <a href="#schedule" class="hud-step" data-scene="3"><span class="hud-dot"></span><span>04 · Rhythm</span></a>
+    <a href="#future" class="hud-step" data-scene="4"><span class="hud-dot"></span><span>05 · Horizon</span></a>
+    <a href="#join" class="hud-step" data-scene="5"><span class="hud-dot"></span><span>06 · Launch</span></a>
+  </aside>
+
+  <main id="main-content" class="story-main">
+    <!-- SCENE 1: GENESIS — 3D CODE HELIX + LIVING PYTHON EXECUTION -->
+    <section class="story-scene scene-hero" id="home" data-scene-index="0" aria-labelledby="hero-heading">
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <p class="hero-eyebrow">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Every great developer starts somewhere. Your journey starts here.</span>
+          </p>
+
           <h1 id="hero-heading" class="hero-title">
-            Build Consistency.<br>
-            <span class="text-gradient">Build Your Future.</span>
+            From Your First Line of Code to Your
+            <span class="text-aurora">Next Big Future.</span>
           </h1>
+
           <p class="hero-subtitle">
-            Master Python, strengthen problem-solving skills and prepare for technical interviews with a structured learning journey.
+            Learn Python. Master Problem Solving. Build Something Extraordinary.
           </p>
+
           <div class="hero-actions">
-            <a href="#join" class="btn btn-primary">Join the Course</a>
-            <a href="#curriculum" class="btn btn-secondary">Explore Curriculum</a>
+            <a href="#join" class="btn btn-primary btn-glow">Begin Your Journey &rarr;</a>
+            <a href="#curriculum" class="btn btn-glass">Explore the Roadmap</a>
           </div>
-          <dl class="hero-metrics" aria-label="Program structure overview">
-            <div class="metric-item">
-              <dt>Python Track</dt>
-              <dd>Weeks 1–12</dd>
-            </div>
-            <div class="metric-item">
-              <dt>Daily Cadence</dt>
-              <dd>Days 1–84</dd>
-            </div>
-            <div class="metric-item">
-              <dt>DSA Track</dt>
-              <dd>Week 13 Onward</dd>
-            </div>
-          </dl>
+
+          <ol class="journey-rail" aria-label="Learning transformation stages">
+            <li class="rail-step is-active" data-step="0"><span>01</span> Beginner</li>
+            <li class="rail-step" data-step="1"><span>02</span> Python Learner</li>
+            <li class="rail-step" data-step="2"><span>03</span> Problem Solver</li>
+            <li class="rail-step" data-step="3"><span>04</span> DSA</li>
+            <li class="rail-step" data-step="4"><span>05</span> Future Opportunities</li>
+          </ol>
         </div>
 
-        <div class="hero-visual" aria-hidden="true">
-          <div class="code-window">
-            <div class="code-window-bar">
-              <div class="window-dots">
-                <span class="dot dot-red"></span>
-                <span class="dot dot-amber"></span>
-                <span class="dot dot-green"></span>
-              </div>
-              <span class="window-filename">consistency_tracker.py</span>
-              <span class="window-badge">Python 3</span>
-            </div>
-            <pre class="code-body"><code><span class="tk-kw">def</span> <span class="tk-fn">daily_progress</span>(day: <span class="tk-type">int</span>, topic: <span class="tk-type">str</span>) -> <span class="tk-type">str</span>:
-    <span class="tk-kw">if</span> day &lt;= <span class="tk-num">84</span>:
-        phase = <span class="tk-str">"Python Foundations"</span>
-    <span class="tk-kw">else</span>:
-        phase = <span class="tk-str">"DSA Begins – Week 13"</span>
-    <span class="tk-kw">return</span> <span class="tk-str">f"Day {day}: {phase} | {topic}"</span>
+        <!-- Living Python Execution Stage -->
+        <div class="live-stage" aria-label="Interactive Python execution story">
+          <div class="stage-chrome">
+            <div class="chrome-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+            <span class="chrome-title" id="hero-filename">day_01_first_line.py</span>
+            <button type="button" class="replay-btn" id="replay-story-btn">Replay</button>
+          </div>
 
-<span class="tk-cm"># Weekly rhythm: Mon–Fri Practice, Sat Interview, Sun Aptitude</span>
-streak = [<span class="tk-str">"Mon"</span>, <span class="tk-str">"Tue"</span>, <span class="tk-str">"Wed"</span>, <span class="tk-str">"Thu"</span>, <span class="tk-str">"Fri"</span>, <span class="tk-str">"Sat"</span>, <span class="tk-str">"Sun"</span>]</code></pre>
-            <div class="code-footer">
-              <div class="progress-header">
-                <span>12-Week Python Milestone</span>
-                <span>Days 1–84</span>
-              </div>
-              <div class="progress-track">
-                <div class="progress-fill"></div>
-              </div>
-              <div class="milestone-pills">
-                <span class="milestone-pill">Weeks 1–4: Core</span>
-                <span class="milestone-pill">Weeks 5–8: Data &amp; OOP</span>
-                <span class="milestone-pill">Weeks 9–12: Mastery</span>
-                <span class="milestone-pill milestone-pill-accent">Week 13: DSA</span>
-              </div>
+          <div class="stage-editor">
+            <pre class="editor-code"><code id="hero-typed-code"></code><span class="editor-caret" aria-hidden="true"></span></pre>
+          </div>
+
+          <div class="stage-console">
+            <div class="console-header">
+              <span>Universe Signal</span>
+              <span class="console-status" id="hero-exec-status">Running...</span>
             </div>
+            <div class="console-output" id="hero-exec-output" aria-live="polite"></div>
+          </div>
+
+          <div class="stage-controls">
+            <button type="button" class="stage-step-btn is-active" data-hero-step="0">1. First Line</button>
+            <button type="button" class="stage-step-btn" data-hero-step="1">2. 84-Day Loop</button>
+            <button type="button" class="stage-step-btn" data-hero-step="2">3. Week 13 DSA</button>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Curriculum Section -->
-    <section class="curriculum section" id="curriculum" aria-labelledby="curriculum-heading">
+    <!-- SCENE 2: 3D PYTHON PATHWAY & INTERACTIVE 12-WEEK WORKBENCH -->
+    <section class="story-scene scene-python" id="curriculum" data-scene-index="1" aria-labelledby="curriculum-heading">
       <div class="container">
-        <div class="section-header">
-          <span class="section-tag">Curriculum Roadmap</span>
-          <h2 id="curriculum-heading" class="section-title">12-Week Python Learning Journey</h2>
-          <p class="section-description">
-            A step-by-step progression across <strong>Days 1–84</strong> designed to build solid Python fundamentals before transitioning into Data Structures and Algorithms.
+        <div class="scene-header">
+          <span class="scene-tag">02 · The 3D Python Pathway</span>
+          <h2 id="curriculum-heading" class="scene-title">
+            12 Weeks Along the Digital Pathway · <span class="text-sky">Days 1–84</span>
+          </h2>
+          <p class="scene-lead">
+            Select any milestone along the glowing pathway to inspect the real Python concepts and code you master each week.
           </p>
         </div>
 
-        <div class="phase-banner">
-          <div class="phase-banner-info">
-            <span class="phase-badge">Phase 1 · Python Core</span>
-            <h3>Weeks 1 to 12 · Days 1–84</h3>
-          </div>
-          <p class="phase-banner-note">Structured daily practice from setup and syntax to problem-solving and assessment.</p>
+        <div class="phase-bar" role="group" aria-label="Filter curriculum phases">
+          <button type="button" class="phase-btn is-active" data-phase="all">All 12 Weeks (Days 1–84)</button>
+          <button type="button" class="phase-btn" data-phase="1">Phase 1 · Foundations (W1–4)</button>
+          <button type="button" class="phase-btn" data-phase="2">Phase 2 · Data &amp; OOP (W5–8)</button>
+          <button type="button" class="phase-btn" data-phase="3">Phase 3 · Mastery (W9–12)</button>
         </div>
 
-        <ol class="curriculum-grid">
-          <li class="week-card">
-            <div class="week-meta">
-              <span class="week-number">Week 1</span>
-              <span class="week-days">Days 1–7</span>
-            </div>
-            <h3 class="week-title">Python Introduction, Setup, Variables and Data Types.</h3>
-          </li>
-          <li class="week-card">
-            <div class="week-meta">
-              <span class="week-number">Week 2</span>
-              <span class="week-days">Days 8–14</span>
-            </div>
-            <h3 class="week-title">Operators, Input, Output and Conditional Statements.</h3>
-          </li>
-          <li class="week-card">
-            <div class="week-meta">
-              <span class="week-number">Week 3</span>
-              <span class="week-days">Days 15–21</span>
-            </div>
-            <h3 class="week-title">Loops, Nested Loops and Pattern Problems.</h3>
-          </li>
-          <li class="week-card">
-            <div class="week-meta">
-              <span class="week-number">Week 4</span>
-              <span class="week-days">Days 22–28</span>
-            </div>
-            <h3 class="week-title">Functions, Parameters, Return Values and Scope.</h3>
-          </li>
-          <li class="week-card">
-            <div class="week-meta">
-              <span class="week-number">Week 5</span>
-              <span class="week-days">Days 29–35</span>
-            </div>
-            <h3 class="week-title">Strings and String Manipulation.</h3>
-          </li>
-          <li class="week-card">
-            <div class="week-meta">
-              <span class="week-number">Week 6</span>
-              <span class="week-days">Days 36–42</span>
-            </div>
-            <h3 class="week-title">Lists and List Operations.</h3>
-          </li>
-          <li class="week-card">
-            <div class="week-meta">
-              <span class="week-number">Week 7</span>
-              <span class="week-days">Days 43–49</span>
-            </div>
-            <h3 class="week-title">Tuples, Sets and Dictionaries.</h3>
-          </li>
-          <li class="week-card">
-            <div class="week-meta">
-              <span class="week-number">Week 8</span>
-              <span class="week-days">Days 50–56</span>
-            </div>
-            <h3 class="week-title">Object-Oriented Programming.</h3>
-          </li>
-          <li class="week-card">
-            <div class="week-meta">
-              <span class="week-number">Week 9</span>
-              <span class="week-days">Days 57–63</span>
-            </div>
-            <h3 class="week-title">Exception Handling and File Handling.</h3>
-          </li>
-          <li class="week-card">
-            <div class="week-meta">
-              <span class="week-number">Week 10</span>
-              <span class="week-days">Days 64–70</span>
-            </div>
-            <h3 class="week-title">Modules, Libraries and Code Organization.</h3>
-          </li>
-          <li class="week-card">
-            <div class="week-meta">
-              <span class="week-number">Week 11</span>
-              <span class="week-days">Days 71–77</span>
-            </div>
-            <h3 class="week-title">Problem Solving and Python Practice.</h3>
-          </li>
-          <li class="week-card">
-            <div class="week-meta">
-              <span class="week-number">Week 12</span>
-              <span class="week-days">Days 78–84</span>
-            </div>
-            <h3 class="week-title">Revision, Coding Challenges and Assessment.</h3>
-          </li>
-        </ol>
+        <div class="curriculum-workbench">
+          <ol class="weeks-list" id="timeline-list">
+            <li class="week-item is-selected" data-phase="1" data-week="1">
+              <button type="button" class="week-select-btn" aria-pressed="true">
+                <span class="wk-badge">Week 1 · Days 1–7</span>
+                <span class="wk-name">Python Introduction, Setup, Variables and Data Types.</span>
+              </button>
+            </li>
+            <li class="week-item" data-phase="1" data-week="2">
+              <button type="button" class="week-select-btn" aria-pressed="false">
+                <span class="wk-badge">Week 2 · Days 8–14</span>
+                <span class="wk-name">Operators, Input, Output and Conditional Statements.</span>
+              </button>
+            </li>
+            <li class="week-item" data-phase="1" data-week="3">
+              <button type="button" class="week-select-btn" aria-pressed="false">
+                <span class="wk-badge">Week 3 · Days 15–21</span>
+                <span class="wk-name">Loops, Nested Loops and Pattern Problems.</span>
+              </button>
+            </li>
+            <li class="week-item" data-phase="1" data-week="4">
+              <button type="button" class="week-select-btn" aria-pressed="false">
+                <span class="wk-badge">Week 4 · Days 22–28</span>
+                <span class="wk-name">Functions, Parameters, Return Values and Scope.</span>
+              </button>
+            </li>
+            <li class="week-item" data-phase="2" data-week="5">
+              <button type="button" class="week-select-btn" aria-pressed="false">
+                <span class="wk-badge">Week 5 · Days 29–35</span>
+                <span class="wk-name">Strings and String Manipulation.</span>
+              </button>
+            </li>
+            <li class="week-item" data-phase="2" data-week="6">
+              <button type="button" class="week-select-btn" aria-pressed="false">
+                <span class="wk-badge">Week 6 · Days 36–42</span>
+                <span class="wk-name">Lists and List Operations.</span>
+              </button>
+            </li>
+            <li class="week-item" data-phase="2" data-week="7">
+              <button type="button" class="week-select-btn" aria-pressed="false">
+                <span class="wk-badge">Week 7 · Days 43–49</span>
+                <span class="wk-name">Tuples, Sets and Dictionaries.</span>
+              </button>
+            </li>
+            <li class="week-item" data-phase="2" data-week="8">
+              <button type="button" class="week-select-btn" aria-pressed="false">
+                <span class="wk-badge">Week 8 · Days 50–56</span>
+                <span class="wk-name">Object-Oriented Programming.</span>
+              </button>
+            </li>
+            <li class="week-item" data-phase="3" data-week="9">
+              <button type="button" class="week-select-btn" aria-pressed="false">
+                <span class="wk-badge">Week 9 · Days 57–63</span>
+                <span class="wk-name">Exception Handling and File Handling.</span>
+              </button>
+            </li>
+            <li class="week-item" data-phase="3" data-week="10">
+              <button type="button" class="week-select-btn" aria-pressed="false">
+                <span class="wk-badge">Week 10 · Days 64–70</span>
+                <span class="wk-name">Modules, Libraries and Code Organization.</span>
+              </button>
+            </li>
+            <li class="week-item" data-phase="3" data-week="11">
+              <button type="button" class="week-select-btn" aria-pressed="false">
+                <span class="wk-badge">Week 11 · Days 71–77</span>
+                <span class="wk-name">Problem Solving and Python Practice.</span>
+              </button>
+            </li>
+            <li class="week-item" data-phase="3" data-week="12">
+              <button type="button" class="week-select-btn" aria-pressed="false">
+                <span class="wk-badge">Week 12 · Days 78–84</span>
+                <span class="wk-name">Revision, Coding Challenges and Assessment.</span>
+              </button>
+            </li>
+          </ol>
 
-        <!-- Transition from Python (Days 1-84) to DSA (Week 13) -->
-        <div class="transition-bridge" aria-hidden="true">
-          <div class="bridge-line"></div>
-          <div class="bridge-pill">Day 84 Completed &rarr; Next Phase</div>
-          <div class="bridge-line"></div>
-        </div>
-
-        <div class="dsa-panel" aria-labelledby="dsa-heading">
-          <div class="dsa-header">
-            <span class="dsa-badge">Phase 2 · Core Algorithms</span>
-            <h3 id="dsa-heading" class="dsa-title">DSA Begins – Week 13</h3>
-            <p class="dsa-subtitle">
-              Once your Python foundation is rock-solid after Day 84, transition into Data Structures and Algorithms for technical interview readiness.
+          <aside class="week-inspector" aria-live="polite">
+            <span class="inspector-tag" id="inspector-week-tag">Week 1 · Days 1–7</span>
+            <h3 class="inspector-title" id="inspector-week-title">Python Introduction, Setup, Variables and Data Types.</h3>
+            <p class="inspector-summary" id="inspector-week-summary">
+              Configure Python cleanly and understand how integers, floats, strings, and booleans store data.
             </p>
-          </div>
-          <ul class="dsa-topics-grid" aria-label="Data Structures and Algorithms topics">
-            <li class="dsa-topic">Arrays</li>
-            <li class="dsa-topic">Strings</li>
-            <li class="dsa-topic">Searching</li>
-            <li class="dsa-topic">Sorting</li>
-            <li class="dsa-topic">Linked Lists</li>
-            <li class="dsa-topic">Stacks</li>
-            <li class="dsa-topic">Queues</li>
-            <li class="dsa-topic">Recursion</li>
-            <li class="dsa-topic">Trees</li>
-            <li class="dsa-topic">Graphs</li>
-            <li class="dsa-topic">Hashing</li>
-            <li class="dsa-topic">Dynamic Programming</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- Weekly Learning Rhythm Section -->
-    <section class="schedule section" id="schedule" aria-labelledby="schedule-heading">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">Weekly Learning Rhythm</span>
-          <h2 id="schedule-heading" class="section-title">A Balanced 7-Day Cadence</h2>
-          <p class="section-description">
-            Build momentum with focused weekday coding practice, followed by dedicated weekend interview and aptitude preparation.
-          </p>
-        </div>
-
-        <div class="schedule-grid">
-          <article class="day-card day-weekday">
-            <span class="day-badge">Weekday</span>
-            <h3 class="day-name">Monday</h3>
-            <p class="day-activity">Learning and Practice</p>
-          </article>
-          <article class="day-card day-weekday">
-            <span class="day-badge">Weekday</span>
-            <h3 class="day-name">Tuesday</h3>
-            <p class="day-activity">Learning and Practice</p>
-          </article>
-          <article class="day-card day-weekday">
-            <span class="day-badge">Weekday</span>
-            <h3 class="day-name">Wednesday</h3>
-            <p class="day-activity">Learning and Practice</p>
-          </article>
-          <article class="day-card day-weekday">
-            <span class="day-badge">Weekday</span>
-            <h3 class="day-name">Thursday</h3>
-            <p class="day-activity">Learning and Practice</p>
-          </article>
-          <article class="day-card day-weekday">
-            <span class="day-badge">Weekday</span>
-            <h3 class="day-name">Friday</h3>
-            <p class="day-activity">Learning and Practice</p>
-          </article>
-          <article class="day-card day-saturday">
-            <span class="day-badge day-badge-saturday">Weekend Focus</span>
-            <h3 class="day-name">Saturday</h3>
-            <p class="day-activity">Interview Day</p>
-            <p class="day-note">Structured technical interview practice and problem-solving review.</p>
-          </article>
-          <article class="day-card day-sunday">
-            <span class="day-badge day-badge-sunday">Weekend Focus</span>
-            <h3 class="day-name">Sunday</h3>
-            <p class="day-activity">Aptitude</p>
-            <p class="day-note">Quantitative, logical, and analytical reasoning sessions.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- FAQ Section -->
-    <section class="faqs section" id="faqs" aria-labelledby="faq-heading">
-      <div class="container faq-container">
-        <div class="section-header">
-          <span class="section-tag">Common Questions</span>
-          <h2 id="faq-heading" class="section-title">Frequently Asked Questions</h2>
-          <p class="section-description">
-            Everything you need to know about the Consistency.AI curriculum structure and weekly schedule.
-          </p>
-        </div>
-
-        <div class="faq-list" id="faq-list">
-          <div class="faq-item">
-            <h3 class="faq-question-heading">
-              <button
-                type="button"
-                class="faq-trigger"
-                aria-expanded="false"
-                aria-controls="faq-panel-1"
-                id="faq-trigger-1"
-              >
-                <span class="faq-question-text">What is Consistency.AI?</span>
-                <span class="faq-icon" aria-hidden="true"></span>
-              </button>
-            </h3>
-            <div
-              id="faq-panel-1"
-              class="faq-panel"
-              role="region"
-              aria-labelledby="faq-trigger-1"
-              hidden
-            >
-              <div class="faq-answer">
-                <p>Consistency.AI is a structured programming course designed to help learners master Python, develop strong problem-solving habits, and prepare systematically for technical interviews through a consistent daily and weekly learning rhythm.</p>
-              </div>
+            <div class="inspector-code-wrap">
+              <div class="inspector-code-bar">Live Concept Code</div>
+              <pre class="inspector-code"><code id="inspector-week-code"></code></pre>
             </div>
-          </div>
-
-          <div class="faq-item">
-            <h3 class="faq-question-heading">
-              <button
-                type="button"
-                class="faq-trigger"
-                aria-expanded="false"
-                aria-controls="faq-panel-2"
-                id="faq-trigger-2"
-              >
-                <span class="faq-question-text">How long is the Python course?</span>
-                <span class="faq-icon" aria-hidden="true"></span>
-              </button>
-            </h3>
-            <div
-              id="faq-panel-2"
-              class="faq-panel"
-              role="region"
-              aria-labelledby="faq-trigger-2"
-              hidden
-            >
-              <div class="faq-answer">
-                <p>The Python foundation track spans 12 weeks, covering Days 1–84. Each week focuses on a specific milestone—from setup, variables, and loops to object-oriented programming, file handling, and a final assessment in Week 12.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <h3 class="faq-question-heading">
-              <button
-                type="button"
-                class="faq-trigger"
-                aria-expanded="false"
-                aria-controls="faq-panel-3"
-                id="faq-trigger-3"
-              >
-                <span class="faq-question-text">When does DSA begin?</span>
-                <span class="faq-icon" aria-hidden="true"></span>
-              </button>
-            </h3>
-            <div
-              id="faq-panel-3"
-              class="faq-panel"
-              role="region"
-              aria-labelledby="faq-trigger-3"
-              hidden
-            >
-              <div class="faq-answer">
-                <p>Data Structures and Algorithms (DSA) begins in Week 13, immediately after you complete the 12-week Python track (Days 1–84). Topics include Arrays, Strings, Searching, Sorting, Linked Lists, Stacks, Queues, Recursion, Trees, Graphs, Hashing, and Dynamic Programming.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <h3 class="faq-question-heading">
-              <button
-                type="button"
-                class="faq-trigger"
-                aria-expanded="false"
-                aria-controls="faq-panel-4"
-                id="faq-trigger-4"
-              >
-                <span class="faq-question-text">What happens during Saturday's interview day?</span>
-                <span class="faq-icon" aria-hidden="true"></span>
-              </button>
-            </h3>
-            <div
-              id="faq-panel-4"
-              class="faq-panel"
-              role="region"
-              aria-labelledby="faq-trigger-4"
-              hidden
-            >
-              <div class="faq-answer">
-                <p>Saturday is dedicated to Interview Day. Learners practice articulating their thought process, solving technical questions under realistic conditions, and reviewing concepts learned during the Monday-to-Friday sessions.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <h3 class="faq-question-heading">
-              <button
-                type="button"
-                class="faq-trigger"
-                aria-expanded="false"
-                aria-controls="faq-panel-5"
-                id="faq-trigger-5"
-              >
-                <span class="faq-question-text">What is the Sunday aptitude session?</span>
-                <span class="faq-icon" aria-hidden="true"></span>
-              </button>
-            </h3>
-            <div
-              id="faq-panel-5"
-              class="faq-panel"
-              role="region"
-              aria-labelledby="faq-trigger-5"
-              hidden
-            >
-              <div class="faq-answer">
-                <p>Sunday is reserved for Aptitude practice, helping learners sharpen quantitative reasoning, logical deduction, and analytical problem-solving skills that complement technical coding rounds.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <h3 class="faq-question-heading">
-              <button
-                type="button"
-                class="faq-trigger"
-                aria-expanded="false"
-                aria-controls="faq-panel-6"
-                id="faq-trigger-6"
-              >
-                <span class="faq-question-text">How can I join the course?</span>
-                <span class="faq-icon" aria-hidden="true"></span>
-              </button>
-            </h3>
-            <div
-              id="faq-panel-6"
-              class="faq-panel"
-              role="region"
-              aria-labelledby="faq-trigger-6"
-              hidden
-            >
-              <div class="faq-answer">
-                <p>You can use the registration form in the Join Us section below to test the signup flow with your name, email address, and 10-digit Indian phone number.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Registration Section -->
-    <section class="registration section" id="join" aria-labelledby="join-heading">
-      <div class="container">
-        <div class="registration-card">
-          <div class="registration-info">
-            <span class="section-tag">Get Started</span>
-            <h2 id="join-heading" class="section-title">Join Consistency.AI</h2>
-            <p class="registration-copy">
-              Start your structured 12-week Python and Week 13+ DSA journey. Fill in your details below to preview the registration experience.
+            <p class="inspector-outcome">
+              <strong>Key Focus:</strong> <span id="inspector-week-focus">Environment setup, variable naming, and core data types.</span>
             </p>
-            <ul class="registration-highlights">
-              <li>12-week Python roadmap (Days 1–84)</li>
-              <li>DSA Begins – Week 13</li>
-              <li>Monday–Friday practice, Saturday Interview Day, Sunday Aptitude</li>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 3: 3D DSA ALGORITHM UNIVERSE -->
+    <section class="story-scene scene-dsa" id="dsa" data-scene-index="2" aria-labelledby="dsa-heading">
+      <div class="container">
+        <div class="scene-header">
+          <span class="scene-tag scene-tag-amber">03 · The Algorithm Universe</span>
+          <h2 id="dsa-heading" class="scene-title">DSA Begins – Week 13</h2>
+          <p class="scene-lead">
+            Beyond Day 84, enter an interconnected 3D algorithm network. Click any node or run a live Breadth-First Search traversal.
+          </p>
+        </div>
+
+        <div class="dsa-lab">
+          <div class="dsa-visualizer">
+            <div class="viz-toolbar">
+              <span class="viz-status" id="viz-status">Selected: Arrays · 5 connected patterns</span>
+              <button type="button" class="viz-run-btn" id="viz-run-btn">Run Graph Traversal</button>
+            </div>
+            <svg
+              id="dsa-svg"
+              class="dsa-svg"
+              viewBox="0 0 560 360"
+              role="img"
+              aria-label="Interactive 12-node DSA algorithm connection network"
+            ></svg>
+          </div>
+
+          <div class="dsa-controls">
+            <ul class="dsa-topic-list" id="dsa-topics-grid" aria-label="Data Structures and Algorithms topics">
+              <li><button type="button" class="dsa-topic-btn is-active" data-topic="Arrays">Arrays</button></li>
+              <li><button type="button" class="dsa-topic-btn" data-topic="Strings">Strings</button></li>
+              <li><button type="button" class="dsa-topic-btn" data-topic="Searching">Searching</button></li>
+              <li><button type="button" class="dsa-topic-btn" data-topic="Sorting">Sorting</button></li>
+              <li><button type="button" class="dsa-topic-btn" data-topic="Linked Lists">Linked Lists</button></li>
+              <li><button type="button" class="dsa-topic-btn" data-topic="Stacks">Stacks</button></li>
+              <li><button type="button" class="dsa-topic-btn" data-topic="Queues">Queues</button></li>
+              <li><button type="button" class="dsa-topic-btn" data-topic="Recursion">Recursion</button></li>
+              <li><button type="button" class="dsa-topic-btn" data-topic="Trees">Trees</button></li>
+              <li><button type="button" class="dsa-topic-btn" data-topic="Graphs">Graphs</button></li>
+              <li><button type="button" class="dsa-topic-btn" data-topic="Hashing">Hashing</button></li>
+              <li><button type="button" class="dsa-topic-btn" data-topic="Dynamic Programming">Dynamic Programming</button></li>
             </ul>
+
+            <div class="dsa-detail-box" id="dsa-pattern-note" aria-live="polite">
+              <strong>Arrays:</strong> Contiguous memory foundation connecting directly to Searching, Sorting, Hashing, and Dynamic Programming.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 4: 7-DAY CONSISTENCY ORBIT -->
+    <section class="story-scene scene-consistency" id="schedule" data-scene-index="3" aria-labelledby="schedule-heading">
+      <div class="container">
+        <div class="scene-header">
+          <span class="scene-tag">04 · Seven Days of Momentum</span>
+          <h2 id="schedule-heading" class="scene-title">Consistency Is the Key</h2>
+          <p class="scene-lead">
+            Travel through seven orbital rings of weekly discipline—five days of focused coding, Saturday Interview Day, and Sunday Aptitude.
+          </p>
+        </div>
+
+        <div class="rhythm-grid">
+          <article class="rhythm-card">
+            <span class="rhythm-day">Monday</span>
+            <p class="rhythm-task">Learning and Practice</p>
+          </article>
+          <article class="rhythm-card">
+            <span class="rhythm-day">Tuesday</span>
+            <p class="rhythm-task">Learning and Practice</p>
+          </article>
+          <article class="rhythm-card">
+            <span class="rhythm-day">Wednesday</span>
+            <p class="rhythm-task">Learning and Practice</p>
+          </article>
+          <article class="rhythm-card">
+            <span class="rhythm-day">Thursday</span>
+            <p class="rhythm-task">Learning and Practice</p>
+          </article>
+          <article class="rhythm-card">
+            <span class="rhythm-day">Friday</span>
+            <p class="rhythm-task">Learning and Practice</p>
+          </article>
+          <article class="rhythm-card rhythm-saturday">
+            <span class="rhythm-badge">Weekend Focus</span>
+            <span class="rhythm-day">Saturday</span>
+            <p class="rhythm-task">Interview Day</p>
+            <p class="rhythm-detail">Technical interview practice and problem-solving review.</p>
+          </article>
+          <article class="rhythm-card rhythm-sunday">
+            <span class="rhythm-badge rhythm-badge-amber">Weekend Focus</span>
+            <span class="rhythm-day">Sunday</span>
+            <p class="rhythm-task">Aptitude</p>
+            <p class="rhythm-detail">Quantitative, logical, and analytical reasoning sessions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 5: THE GOLDEN-BLUE HORIZON & FAQS -->
+    <section class="story-scene scene-future" id="future" data-scene-index="4" aria-labelledby="future-heading">
+      <div class="container">
+        <div class="scene-header">
+          <span class="scene-tag scene-tag-amber">05 · The Golden-Blue Horizon</span>
+          <h2 id="future-heading" class="scene-title">Where Daily Effort Meets Future Opportunities</h2>
+          <p class="scene-lead">
+            The dark digital tunnel opens onto a sunlit golden-blue horizon—uniting Python fluency, DSA thinking, and weekly interview readiness.
+          </p>
+        </div>
+
+        <div class="horizon-pillars">
+          <article class="horizon-card">
+            <span class="pillar-num">01</span>
+            <h3>Python Foundation</h3>
+            <p>12 structured weeks (Days 1–84) from first setup to OOP and coding challenges.</p>
+          </article>
+          <article class="horizon-card">
+            <span class="pillar-num">02</span>
+            <h3>DSA Mastery</h3>
+            <p>Week 13 onward builds algorithmic thinking across 12 core data structures &amp; patterns.</p>
+          </article>
+          <article class="horizon-card">
+            <span class="pillar-num">03</span>
+            <h3>Interview Readiness</h3>
+            <p>Weekly Saturday Interview Days and Sunday Aptitude sessions build calm execution.</p>
+          </article>
+        </div>
+
+        <div class="faq-block" id="faqs" aria-labelledby="faq-heading">
+          <h2 id="faq-heading" class="faq-section-title">Frequently Asked Questions</h2>
+          <div class="faq-list" id="faq-list">
+            <div class="faq-item">
+              <h3 class="faq-question-heading">
+                <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-1" id="faq-trigger-1">
+                  <span>What is Consistency.AI?</span>
+                  <span class="faq-icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div id="faq-panel-1" class="faq-panel" role="region" aria-labelledby="faq-trigger-1" hidden>
+                <div class="faq-answer">
+                  <p>Consistency.AI is a structured programming course designed to help learners master Python, develop strong problem-solving habits, and prepare systematically for technical interviews through a consistent daily and weekly learning rhythm.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <h3 class="faq-question-heading">
+                <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-2" id="faq-trigger-2">
+                  <span>How long is the Python course?</span>
+                  <span class="faq-icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div id="faq-panel-2" class="faq-panel" role="region" aria-labelledby="faq-trigger-2" hidden>
+                <div class="faq-answer">
+                  <p>The Python foundation track spans 12 weeks, covering Days 1–84. Each week focuses on a specific milestone—from setup, variables, and loops to object-oriented programming, file handling, and a final assessment in Week 12.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <h3 class="faq-question-heading">
+                <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-3" id="faq-trigger-3">
+                  <span>When does DSA begin?</span>
+                  <span class="faq-icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div id="faq-panel-3" class="faq-panel" role="region" aria-labelledby="faq-trigger-3" hidden>
+                <div class="faq-answer">
+                  <p>Data Structures and Algorithms (DSA) begins in Week 13, immediately after you complete the 12-week Python track (Days 1–84). Topics include Arrays, Strings, Searching, Sorting, Linked Lists, Stacks, Queues, Recursion, Trees, Graphs, Hashing, and Dynamic Programming.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <h3 class="faq-question-heading">
+                <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-4" id="faq-trigger-4">
+                  <span>What happens during Saturday's interview day?</span>
+                  <span class="faq-icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div id="faq-panel-4" class="faq-panel" role="region" aria-labelledby="faq-trigger-4" hidden>
+                <div class="faq-answer">
+                  <p>Saturday is dedicated to Interview Day. Learners practice articulating their thought process, solving technical questions under realistic conditions, and reviewing concepts learned during the Monday-to-Friday sessions.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <h3 class="faq-question-heading">
+                <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-5" id="faq-trigger-5">
+                  <span>What is the Sunday aptitude session?</span>
+                  <span class="faq-icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div id="faq-panel-5" class="faq-panel" role="region" aria-labelledby="faq-trigger-5" hidden>
+                <div class="faq-answer">
+                  <p>Sunday is reserved for Aptitude practice, helping learners sharpen quantitative reasoning, logical deduction, and analytical problem-solving skills that complement technical coding rounds.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <h3 class="faq-question-heading">
+                <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-6" id="faq-trigger-6">
+                  <span>How can I join the course?</span>
+                  <span class="faq-icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div id="faq-panel-6" class="faq-panel" role="region" aria-labelledby="faq-trigger-6" hidden>
+                <div class="faq-answer">
+                  <p>You can use the registration form in the Join Us section below to test the signup flow with your name, email address, and 10-digit Indian phone number.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 6: FINAL INVITATION -->
+    <section class="story-scene scene-invitation" id="join" data-scene-index="5" aria-labelledby="join-heading">
+      <div class="container">
+        <div class="invitation-card">
+          <div class="invitation-info">
+            <span class="scene-tag scene-tag-amber">06 · Launch Your Future</span>
+            <h2 id="join-heading" class="scene-title">
+              Your Future Is Built One Consistent Step at a Time.
+            </h2>
+            <p class="invitation-copy">
+              Step onto the pathway from Beginner to Python Learner, Problem Solver, and DSA. Preview the registration flow below.
+            </p>
             <p class="demo-notice">
               <strong>Note:</strong> This is a frontend demonstration only. Submitted details are validated in your browser and are not stored or transmitted anywhere.
             </p>
           </div>
 
-          <div class="registration-form-wrap">
-            <form id="registration-form" class="registration-form" novalidate>
-              <div class="form-group">
-                <label for="full-name" class="form-label">Full Name</label>
-                <input
-                  type="text"
-                  id="full-name"
-                  name="fullName"
-                  class="form-input"
-                  placeholder="Enter your full name"
-                  autocomplete="name"
-                  required
-                  aria-describedby="full-name-error"
-                >
-                <p id="full-name-error" class="form-error" role="alert" aria-live="polite"></p>
-              </div>
-
-              <div class="form-group">
-                <label for="email-address" class="form-label">Email Address</label>
-                <input
-                  type="email"
-                  id="email-address"
-                  name="email"
-                  class="form-input"
-                  placeholder="you@example.com"
-                  autocomplete="email"
-                  required
-                  aria-describedby="email-address-error"
-                >
-                <p id="email-address-error" class="form-error" role="alert" aria-live="polite"></p>
-              </div>
-
-              <div class="form-group">
-                <label for="phone-number" class="form-label">Phone Number</label>
-                <input
-                  type="tel"
-                  id="phone-number"
-                  name="phone"
-                  class="form-input"
-                  placeholder="10-digit Indian mobile number"
-                  inputmode="numeric"
-                  maxlength="10"
-                  autocomplete="tel-national"
-                  required
-                  aria-describedby="phone-number-hint phone-number-error"
-                >
-                <p id="phone-number-hint" class="form-hint">Enter 10 digits without country code (e.g., 9876543210).</p>
-                <p id="phone-number-error" class="form-error" role="alert" aria-live="polite"></p>
-              </div>
-
-              <button type="submit" class="btn btn-primary btn-submit">Submit Registration</button>
-
-              <div
-                id="form-success"
-                class="form-success"
-                role="status"
-                aria-live="polite"
-                hidden
+          <form id="registration-form" class="registration-form" novalidate>
+            <div class="form-group">
+              <label for="full-name" class="form-label">Full Name</label>
+              <input
+                type="text"
+                id="full-name"
+                name="fullName"
+                class="form-input"
+                placeholder="Enter your full name"
+                autocomplete="name"
+                required
+                aria-describedby="full-name-error"
               >
-                <h3 class="success-title">Registration Validated</h3>
-                <p class="success-message" id="form-success-text"></p>
-              </div>
-            </form>
-          </div>
+              <p id="full-name-error" class="form-error" role="alert" aria-live="polite"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="email-address" class="form-label">Email Address</label>
+              <input
+                type="email"
+                id="email-address"
+                name="email"
+                class="form-input"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+                aria-describedby="email-address-error"
+              >
+              <p id="email-address-error" class="form-error" role="alert" aria-live="polite"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="phone-number" class="form-label">Phone Number</label>
+              <input
+                type="tel"
+                id="phone-number"
+                name="phone"
+                class="form-input"
+                placeholder="10-digit Indian mobile number"
+                inputmode="numeric"
+                maxlength="10"
+                autocomplete="tel-national"
+                required
+                aria-describedby="phone-number-hint phone-number-error"
+              >
+              <p id="phone-number-hint" class="form-hint">Enter 10 digits without country code (e.g., 9876543210).</p>
+              <p id="phone-number-error" class="form-error" role="alert" aria-live="polite"></p>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-glow btn-submit">Start Learning Today &rarr;</button>
+
+            <div id="form-success" class="form-success" role="status" aria-live="polite" hidden>
+              <h3 class="success-title">Registration Validated</h3>
+              <p class="success-message" id="form-success-text"></p>
+            </div>
+          </form>
         </div>
       </div>
     </section>
